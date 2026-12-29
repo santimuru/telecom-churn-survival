@@ -38,8 +38,8 @@ Together they answer: who is at risk, how urgent is it, and why · in one unifie
 ## Key Results
 
 - **Contract type** is the strongest predictor: month-to-month customers have materially shorter median survival than 1- or 2-year contract holders (exact values shown on the live dashboard).
-- **Targeting the top 20%** by churn score captures the majority of all churners · a 3-4x lift over random selection.
-- **Online Security and Tech Support** are the strongest protective factors in the Cox model (HR < 1, p < 0.001).
+- **Targeting the top 20%** by churn score captures about half of all churners (51%) · a 2.5x lift over random selection.
+- **Online Security and Tech Support** are the strongest protective factors in the Cox model after contract length (HR 0.57 and 0.63, p < 0.001).
 - Customers with above-median monthly charges churn at substantially higher rates than those below (computed live in the dashboard).
 
 ---
